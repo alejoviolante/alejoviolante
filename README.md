@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hola, soy Alejo 👋
 
-<!--
-**alejoviolante/alejoviolante** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador Python y Frontend de Buenos Aires, Argentina.
+Buscando mi primera experiencia en un equipo de desarrollo.
 
-Here are some ideas to get you started:
+## Lo que sé
+- **Backend:** Python, SQLite
+- **Frontend:** HTML, CSS, JavaScript
+- **Herramientas:** Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos
+- **ABMC en Python:** sistema de altas, bajas, modificaciones y consultas con base de datos SQLite.
+- **Web prototipo:** sitio responsive hecho con HTML y CSS.
+
+## Contacto
+- LinkedIn: https://www.linkedin.com/in/alejo-nahuel-violante-441420232/
